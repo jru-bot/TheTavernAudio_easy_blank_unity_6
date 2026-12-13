@@ -1,5 +1,6 @@
 using UnityEngine;
 using FMODUnity;
+using FMOD.Studio;
 
 /// <summary>
 /// Zarządza odtwarzaniem dźwięków kroków, skoków i lądowania w zależności od powierzchni.
@@ -7,7 +8,7 @@ using FMODUnity;
 public class Footsteps : MonoBehaviour
 {
     // FMOD - Instancje zdarzeń.
-    private FMOD.Studio.EventInstance footstepsSoundInstance;
+    private EventInstance footstepsSoundInstance;
     private FMOD.Studio.EventInstance jumpSoundInstance;
     private FMOD.Studio.EventInstance landSoundInstance;
 

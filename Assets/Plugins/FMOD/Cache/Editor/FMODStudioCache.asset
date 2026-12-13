@@ -96,7 +96,7 @@ MonoBehaviour:
   Path: Fmod/tawern/Build/Desktop/Master.bank
   Name: Master
   StudioPath: bank:/Master
-  lastModified: 639297361165253413
+  lastModified: 639327454725030560
   FileSizes:
   - Name: Desktop
     Value: 6333056
@@ -128,7 +128,7 @@ MonoBehaviour:
   StringsBanks:
   - {fileID: 4632352879838545479}
   cacheVersion: 131861
-  cacheTime: 639297361165272946
+  cacheTime: 639327454725045645
   SerializableEventsDict:
   - key: event:/people
     index: 0
@@ -237,7 +237,7 @@ MonoBehaviour:
   Path: Fmod/tawern/Build/Desktop/Master.strings.bank
   Name: Master.strings
   StudioPath: bank:/Master.strings
-  lastModified: 639297361165272946
+  lastModified: 639327454725045645
   FileSizes:
   - Name: Desktop
     Value: 1004
